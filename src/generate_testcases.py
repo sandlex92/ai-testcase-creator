@@ -1,4 +1,3 @@
-# src/generate_testcases.py
 import argparse
 import json
 import os

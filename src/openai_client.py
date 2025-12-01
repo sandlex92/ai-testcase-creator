@@ -1,4 +1,3 @@
-# src/openai_client.py
 import os
 import requests
 from typing import List, Dict, Optional

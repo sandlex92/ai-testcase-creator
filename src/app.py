@@ -1,4 +1,3 @@
-# src/app.py
 import os
 import json
 from flask import Flask, request, render_template_string, redirect, url_for, flash
