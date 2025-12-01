@@ -1,0 +1,2 @@
+As a user, I want to search for tours by origin and destination city on the IRCTC tourism site so that I can find packages available from Kolkata to Delhi.
+Search form accepts origin/destination city names and returns a list of tours matching those cities.
